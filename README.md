@@ -4,6 +4,7 @@ limingxin's blogs
 ## 好记性 ⭐️
 
 - [macOS 如何查看本地 IP 与公网 IP？](https://github.com/mrlmx/blogs/issues/5) - 2026-02-04
+- [Chrome DevTools 如何调试失去焦点后自动消失的元素？](https://github.com/mrlmx/blogs/issues/6) - 2026-12-09
 
 ## ⭐️ 路历程
 
